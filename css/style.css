@@ -1,0 +1,89 @@
+/* ===== Body padding for fixed navbar ===== */
+/* body {
+    padding-top: 90px;
+  } */
+  
+  /* ===== Hero Section ===== */
+  .hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('../images/Treadmill-Hire.jpg') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  /* Hero Title Animation */
+  .hero-title {
+    display: inline-block;
+    font-size: 3rem;
+    font-weight: bold;
+    animation: colorPulse 2s ease-in-out infinite alternate;
+  }
+  
+  @keyframes colorPulse {
+    0% { color: #fff; }
+    50% { color: #ffc107; } /* رنگ زرد Bootstrap */
+    100% { color: #fff; }
+  }
+  
+  /* Fade-in Animation برای دیگر المان‌ها */
+  .animate-fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s ease-out;
+  }
+  
+  .animate-fade.delay-1 { transition-delay: 0.3s; }
+  .animate-fade.delay-2 { transition-delay: 0.6s; }
+  
+  /* ===== Navbar Default ===== */
+  .custom-navbar {
+    padding: 25px 0;
+    transition: all 0.4s ease;
+    background: transparent;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+  }
+  .nav-link i {
+    margin-right: 8px; /* فاصله بین آیکون و متن */
+  }
+  @media (max-width: 768px) {
+    .nav-link i {
+      font-size: 0.9rem;
+    }
+  }
+  .custom-navbar .nav-link,
+  .custom-navbar .navbar-brand {
+    color: #fff;
+    transition: color 0.3s;
+  }
+  
+  /* ===== Navbar After Scroll ===== */
+  .custom-navbar.scrolled {
+    background: #111;
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
+  .custom-navbar.scrolled .nav-link,
+  .custom-navbar.scrolled .navbar-brand {
+    color: #f8f9fa;
+  }
+  
+  /* Navbar Hover */
+  .custom-navbar .nav-link:hover {
+    color: #ffc107;
+  }
+  
+  /* ===== Responsive Hero Text ===== */
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+  }
